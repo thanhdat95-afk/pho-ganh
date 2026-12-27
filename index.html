@@ -81,12 +81,12 @@ ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;text-align:left}li{di
 #hud.vo :has(>#cbar){display:none}#esao:empty,#eg:empty{display:none}
 /* trang Hôm nay và sổ của quán */
 h3{margin:4px 0 0;font:400 18px/1.2 "Paytone One",system-ui,sans-serif}#phien{display:block;padding:8px 12px;background:#ff8a2b;color:var(--ink);font-size:17px}#phien b{font-weight:400}#phien span{display:block;font:500 14px/1.25 "Be Vietnam Pro",system-ui,sans-serif}#phien:disabled{background:#e0cfa6;color:#6d5839;border-color:#b9a274;cursor:default}#viecdu,#sogt{font-size:14px}#qback,#sodong{position:sticky;bottom:-4px;z-index:1}#qback{background:var(--giay)}#qback,#sodong,#cback,#go{box-shadow:0 14px 0 6px var(--giay)}
-#viec li,#sotrang li{padding:8px 0;border-top:2px solid #e0cfa6;gap:10px}#viec li>div,#sotrang li>div{flex:1;font-size:15px;line-height:1.3}#viec span,#sotrang span{font-weight:700}#viec i,#sotrang i{display:inline-block;vertical-align:middle;width:calc(100% - 92px);height:9px;margin-right:7px;border:2px solid var(--ink);border-radius:6px;background:#e0cfa6;overflow:hidden}#viec i s,#sotrang i s{display:block;height:100%;background:var(--nghe)}#viec u,#sotrang u{font-size:13px;text-decoration:none;white-space:nowrap}#viec span,#sotrang span,#sotrang small{display:block}#viec li button,#sotrang li button{font-size:15px;min-height:44px;padding:4px 10px;white-space:nowrap}#viec li button:disabled,#sotrang li button:disabled{background:#e0cfa6;color:#6d5839;border-color:#b9a274;cursor:default}#viec em,#sotrang em{font-style:normal;font-weight:700;color:#2c6b38}
+#viec li,:is(#sotrang,#ghitrang) li{padding:8px 0;border-top:2px solid #e0cfa6;gap:10px}#viec li>div,:is(#sotrang,#ghitrang) li>div{flex:1;font-size:15px;line-height:1.3}#viec span,:is(#sotrang,#ghitrang) span{font-weight:700}#viec i,:is(#sotrang,#ghitrang) i{display:inline-block;vertical-align:middle;width:calc(100% - 92px);height:9px;margin-right:7px;border:2px solid var(--ink);border-radius:6px;background:#e0cfa6;overflow:hidden}#viec i s,:is(#sotrang,#ghitrang) i s{display:block;height:100%;background:var(--nghe)}#viec u,:is(#sotrang,#ghitrang) u{font-size:13px;text-decoration:none;white-space:nowrap}#viec span,:is(#sotrang,#ghitrang) span,:is(#sotrang,#ghitrang) small{display:block}#viec li button,:is(#sotrang,#ghitrang) li button{font-size:15px;min-height:44px;padding:4px 10px;white-space:nowrap}#viec li button:disabled,:is(#sotrang,#ghitrang) li button:disabled{background:#e0cfa6;color:#6d5839;border-color:#b9a274;cursor:default}#viec em,:is(#sotrang,#ghitrang) em{font-style:normal;font-weight:700;color:#2c6b38}
 #so .top b{color:var(--son)}.bac{flex:none;width:34px;height:34px;border:3px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-size:16px;background:#e0cfa6}.bac.b1{background:#d9955b}.bac.b2{background:#cfd8dc}.bac.b3{background:var(--nghe)}
 #sotrang.khach li{align-items:flex-start}#sotrang canvas{position:static;touch-action:auto;width:64px;height:64px;flex:none;border:3px solid var(--ink);border-radius:14px;background:#cfe3d2}#sotrang li b+em{margin-left:8px;font-size:14px}#sotrang li b{font-size:17px}#sotrang li p{margin:5px 0;font-size:15px;line-height:1.4}#sotrang small{font-size:13px;color:#6d5839}.hai button{position:relative}.hai .cham:after{content:"";position:absolute;top:-6px;right:-5px;width:12px;height:12px;border-radius:50%;background:#ff5a45;border:2px solid var(--ink)}
 /* cài đặt, sao lưu, cửa hàng */
 #cho .hai{grid-template-columns:1fr 1fr 1fr}#cho .hai button{font-size:15px}#cai .hai button,#cai>.card>button:not(.ghost){background:var(--nghe);color:var(--ink);font-size:16px}#cai .hai button[aria-pressed=false]{background:#e0cfa6}#cai .hai button:only-child,#cai .hai button[hidden]+button,#cai .hai:has(button[hidden]) button{grid-column:1/-1}#thu{display:grid;gap:10px;padding-top:10px;border-top:2px solid #e0cfa6}#thu button{background:#e0cfa6!important;color:var(--ink);font-size:15px;min-height:44px}
-#lma{width:100%;padding:8px 10px;border:3px solid var(--ink);border-radius:12px;background:#fffaf0;color:var(--ink);font:500 13px/1.4 ui-monospace,Consolas,monospace;resize:none;overflow-wrap:anywhere;user-select:text;-webkit-user-select:text}#luu .hai button{background:var(--nghe)}#ltb:empty{display:none}#ltb{font-weight:700;font-size:15px}#lxoa{color:#a8261b}#rieng .card{text-align:left}#rieng h2,#muam{text-align:center}#muam{font-weight:700;font-size:18px}#mua{z-index:8;background:rgba(20,14,12,.86)}#do #khoiphuc{background:none;border-color:transparent;grid-column:1/-1}
+#lma,#ghma{width:100%;padding:8px 10px;border:3px solid var(--ink);border-radius:12px;background:#fffaf0;color:var(--ink);font:500 13px/1.4 ui-monospace,Consolas,monospace;resize:none;overflow-wrap:anywhere;user-select:text;-webkit-user-select:text}#luu .hai button{background:var(--nghe)}#ltb:empty,#ghtb:empty{display:none}#ltb,#ghtb{font-weight:700;font-size:15px}#lxoa{color:#a8261b}#rieng .card{text-align:left}#rieng h2,#muam{text-align:center}#muam{font-weight:700;font-size:18px}#mua{z-index:8;background:rgba(20,14,12,.86)}#do #khoiphuc{background:none;border-color:transparent;grid-column:1/-1}
 </style></head><body>
 <canvas id="cv" aria-label="Khung chơi: khách đứng phía trên, tô phở ở giữa, nồi nước dùng và tủ nguyên liệu phía dưới"></canvas>
 <div id="hud" hidden>
@@ -111,8 +111,9 @@ h3{margin:4px 0 0;font:400 18px/1.2 "Paytone One",system-ui,sans-serif}#phien{di
 <section id="cho" class="mid" hidden><div class="card"><div class="top"><h2>Hàng xén</h2><b id="vi"></b></div><div class="hai"><button id="cdo" aria-pressed="true">Đồ nghề</button><button id="cng" aria-pressed="false">Người bán</button><button id="ctr" aria-pressed="false">Trang trí</button></div><p id="cm"></p><ul id="do"></ul><div id="nb" hidden><canvas id="nbv" width="620" height="340"></canvas><h3 id="nbt"></h3><p id="nbk"></p><p id="nbm"></p><p id="nbs"></p><button id="nbn"></button><div id="nbl"></div></div><button id="cback" data-first>Xong</button></div></section>
 <section id="qua" class="mid" hidden><div class="card"><h2>Hôm nay</h2><p id="qm"></p><ol id="ql"></ol><button id="qnhan" data-first></button><button id="qxem" class="xem" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM10 9l5 3-5 3z"/></svg><span></span></button><button id="phien"><b id="pht"></b><span id="phk"></span></button><h3>Việc trong ngày</h3><ul id="viec"></ul><p id="viecdu"></p><button id="qback" class="ghost">Về phố</button></div></section>
 <section id="so" class="mid" hidden><div class="card"><div class="top"><h2>Sổ của quán</h2><b id="sovi"></b></div><div class="hai"><button id="stt" aria-pressed="true">Thành tựu</button><button id="skh" aria-pressed="false">Khách quen</button></div><p id="sogt"></p><ul id="sotrang"></ul><button id="sodong" data-first>Xong</button></div></section>
-<section id="cai" class="mid" hidden><div class="card"><h2>Cài đặt</h2><button id="ngu"></button><div class="hai"><button id="nhac"></button><button id="tdong"></button></div><button id="mute"></button><div class="hai"><button id="tha"></button><button id="rung"></button></div><p>Thong thả: khách chờ lâu gần gấp đôi, sao vẫn tính như thường. Giờ cao điểm, phiên chợ và bán không nghỉ thì không áp dụng.</p><div class="hai"><button id="nluu">Sao lưu</button><button id="nrieng">Riêng tư</button></div><div id="thu"><h3>Nút dành cho bản thử</h3><button id="unlock"></button><button id="qcbat"></button><button id="chbat"></button><p>Mở hết màn để thử không làm mất sao đã có.</p></div><button id="caiback" class="ghost" data-first>Về phố</button></div></section>
+<section id="cai" class="mid" hidden><div class="card"><h2>Cài đặt</h2><button id="ngu"></button><div class="hai"><button id="nhac"></button><button id="tdong"></button></div><button id="mute"></button><div class="hai"><button id="tha"></button><button id="rung"></button></div><p>Thong thả: khách chờ lâu gần gấp đôi, sao vẫn tính như thường. Giờ cao điểm, phiên chợ và bán không nghỉ thì không áp dụng.</p><button id="nghi">Sổ lượt chơi</button><div class="hai"><button id="nluu">Sao lưu</button><button id="nrieng">Riêng tư</button></div><div id="thu"><h3>Nút dành cho bản thử</h3><button id="unlock"></button><button id="qcbat"></button><button id="chbat"></button><p>Mở hết màn để thử không làm mất sao đã có.</p></div><button id="caiback" class="ghost" data-first>Về phố</button></div></section>
 <section id="luu" class="mid" hidden><div class="card"><h2>Sao lưu</h2><p>Tiến độ chỉ nằm trong máy này. Chép mã dưới đây cất đi, khi đổi máy thì dán vào để chơi tiếp.</p><textarea id="lma" rows="4" spellcheck="false" autocomplete="off" aria-label="Mã sao lưu"></textarea><div class="hai"><button id="lchep">Chép mã</button><button id="lnhap">Dùng mã này</button></div><p id="ltb" role="status"></p><button id="lxoa" class="ghost">Xóa hết tiến độ</button><button id="lxong" data-first>Xong</button></div></section>
+<section id="ghi" class="mid" hidden><div class="card"><h2>Sổ lượt chơi</h2><p>Mỗi chặng đã thắng mấy lượt trên tổng số lượt chơi. Sổ chỉ nằm trong máy này, muốn góp ý cho người làm game thì chép rồi gửi giúp nhé.</p><ul id="ghitrang"></ul><textarea id="ghma" rows="4" readonly spellcheck="false" aria-label="Nội dung sổ"></textarea><p id="ghtb" role="status"></p><button id="ghchep">Chép sổ</button><button id="ghxong" class="ghost" data-first>Xong</button></div></section>
 <section id="rieng" class="mid" hidden><div class="card"><h2>Riêng tư</h2><p>Game không cần tài khoản, không hỏi tên, số điện thoại hay vị trí.</p><p>Tiến độ được lưu trong máy của bạn, không gửi đi đâu. Xóa game hoặc xóa dữ liệu trình duyệt là mất, nên hãy chép mã sao lưu.</p><p>Khi có mạng, game tải kiểu chữ từ Google Fonts. Bản này chưa có quảng cáo thật và chưa bán gì bằng tiền thật.</p><button id="rback" data-first>Xong</button></div></section>
 <section id="cuu" class="mid" hidden><div class="card"><h2>Hết tim rồi!</h2><p>Ba khách đã bỏ đi. Bán tiếp với một tim, hay dọn hàng và nhận nửa số tiền đã bán?</p><button id="cuuxem" class="xem" data-first><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM10 9l5 3-5 3z"/></svg><span>Xem quảng cáo: +1 tim</span></button><button id="cuuthoi">Dọn hàng</button></div></section>
 <section id="qc" class="mid" hidden><div class="card"><h2>Quảng cáo thử</h2><p>Chỗ này sau sẽ là quảng cáo thật. Bản thử không gọi mạng quảng cáo nào và không thu tiền.</p><p id="qcd"></p><button id="qcx"></button></div></section>
@@ -125,6 +126,8 @@ h3{margin:4px 0 0;font:400 18px/1.2 "Paytone One",system-ui,sans-serif}#phien{di
 //   Quán nhỏ: dọn rửa, mất điện, xe đua, áo vàng, thêm mưa và nhóm   ·  Quán lớn: tầng hai, quẩy, không người lái, đoàn kiểm tra
 //   Chợ hoa Tết: cành đào che phiếu, gió bay phiếu, mâm mang về, pháo hoa (không phải dọn rửa)
 //   Mức tối đa: màn thường 4 thứ, màn thứ chín 5, màn cuối 6, mỗi màn dạy 1 thứ mới. Khách khó tính có ở hầu hết các màn từ màn 5 nên không tính vào mức này. Kiểm tra: node test/hoat-dong.js Muốn chỉnh độ khó chỉ cần sửa file này.
+// MỤC TIÊU ĐỘ KHÓ: tỉ lệ thắng trung bình cả chặng của "mới chơi" (test/bot.js): gánh rong 95 trở lên · đường tàu 85-92 · quán nhỏ 75-80 · quán lớn 65-72 · chợ Tết 60-72.
+//   Trong một chặng: màn đầu dễ để nghỉ, màn thứ tám nghỉ tay, màn chín và mười khó nhất. Không màn nào dưới 42.
 // n: số khách · gap: giây giữa hai lượt khách · pat: giây khách chờ được
 // group: khách đến theo nhóm mấy người (lặp vòng) · hanh: tỉ lệ khách ăn hành (null = chưa có hành)
 // ga: tỉ lệ gọi phở gà · rao: có nút Rao phở · quen: khách quen (số thứ tự: nhân vật), mỗi màn 1-2 người, mỗi lần ghé cách nhau từ 4 khách
@@ -183,74 +186,74 @@ const LEVELS = [
   { ...RAY, ten: 'Hẹn ở sân ga', moi: 'Màn nghỉ tay. Hai khách quen ngày nào cũng ghé trước giờ tàu, mời họ tách cà phê nhé.',
     n: 16, gap: 6.4, pat: 30, group: [1, 2], cf: .4, quen: { 0: 'ongdo', 2: 'bacu', 5: 'ongdo', 7: 'bacu', 10: 'ongdo', 13: 'bacu' }, ev: [{ at: 9, k: 'tau' }], nv: { k: 'noWrong' } },
   { ...RAY, ten: 'Mưa trên đường ray', moi: 'Trời sầm lại là sắp mưa: kéo dây hạ bạt kẻo khách ướt. Tàu tới thì cũng dây ấy để thu bàn. Khách vội và khách Tây lẫn lộn, đọc kỹ rồi hãy làm.',
-    n: 22, gap: 6.3, pat: 31, group: [1, 2], cf: .3, la: { 3: 'voi', 6: 'tay', 9: 'kho', 11: 'voi', 15: 'tay', 19: 'voi' }, ev: [{ at: 4, k: 'rain' }, { at: 10, k: 'tau' }, { at: 17, k: 'tau' }], nv: { k: 'noLeave' } },
+    n: 22, gap: 6.4, pat: 32, group: [1, 2], cf: .3, la: { 3: 'voi', 6: 'tay', 9: 'kho', 11: 'voi', 15: 'tay', 19: 'voi' }, ev: [{ at: 4, k: 'rain' }, { at: 10, k: 'tau' }, { at: 17, k: 'tau' }], nv: { k: 'noLeave' } },
   { ...RAY, ten: 'Chuyến tàu cuối năm', toi: true, moi: 'Ai cũng muốn ăn bát phở nóng trước khi lên tàu về quê. Đêm bán lớn nhất của phố đường tàu!',
-    n: 23, gap: 6.3, pat: 31, group: [1, 2, 1, 3], cf: .3, la: { 3: 'voi', 7: 'tay', 9: 'kho', 12: 'voi', 15: 'kho', 17: 'tay', 21: 'voi' }, ev: [{ at: 5, k: 'tau' }, { at: 10, k: 'trom' }, { at: 15, k: 'tau' }, { at: 20, k: 'trom' }], nv: { k: 'combo', v: 15 } },
+    n: 23, gap: 6.1, pat: 30, group: [1, 2, 1, 3], cf: .3, la: { 3: 'voi', 7: 'tay', 9: 'kho', 12: 'voi', 15: 'kho', 17: 'tay', 21: 'voi' }, ev: [{ at: 5, k: 'tau' }, { at: 10, k: 'trom' }, { at: 15, k: 'tau' }, { at: 20, k: 'trom' }], nv: { k: 'combo', v: 15 } },
   // ---------- Quán nhỏ ----------
   { ...QUAN, ten: 'Khai trương', moi: 'Có quán đàng hoàng rồi, khỏi lo tàu với chuột! Vẫn bốn bàn, hai tô. Bấm bánh phở hai lần là cả hai tô đều có bánh. Có khách khó tính, nhớ ai đến trước nhé.',
     n: 15, gap: 5.4, pat: 25, group: [1, 2], la: { 3: 'kho', 7: 'kho', 11: 'kho' }, nv: { k: 'combo', v: 8 } },
   { ...QUAN, ten: 'Dọn bàn', moi: 'Khách ăn xong để lại tô bẩn. Chạm vào bàn để dọn, chưa dọn thì khách mới không có chỗ ngồi.',
-    n: 16, gap: 5.7, pat: 26, group: [1, 2], don: true, la: { 4: 'kho', 10: 'quyt', 13: 'kho' }, nv: { k: 'noLeave' } },
+    n: 16, gap: 5.8, pat: 26.5, group: [1, 2], don: true, la: { 4: 'kho', 10: 'quyt', 13: 'kho' }, nv: { k: 'noLeave' } },
   { ...QUAN, ten: 'Hết tô sạch', moi: 'Cả quán chỉ có 5 cái tô. Giữ chậu nước để rửa. Mẹo: vừa chan nước vừa rửa tô được đấy.',
     n: 16, gap: 6.5, pat: 30, group: [1, 2], don: true, bowls: 5, la: { 3: 'kho', 7: 'kho', 11: 'voi', 14: 'kho' }, nv: { k: 'perfect', v: 10 } },
   { ...QUAN, ten: 'Đi cả nhóm', moi: 'Lại có khách đi cả nhóm, dải màu nối bàn. Phục vụ trọn nhóm trong 8 giây thì được thưởng, mà nhớ dọn bàn cho kịp.',
     n: 18, gap: 6.2, pat: 27, group: [2, 1, 3], don: true, bowls: 6, nhom: true, la: { 2: 'kho', 8: 'kho', 14: 'kho' }, nv: { k: 'nhom', v: 3 } },
   { ...QUAN, ten: 'Mưa rồi!', moi: 'Trời sầm lại là sắp mưa. Kéo dây để hạ bạt, không thì khách ướt và mau bỏ đi.',
-    n: 17, gap: 6.5, pat: 29, group: [1, 2], don: true, bowls: 6, la: { 3: 'kho', 7: 'voi', 10: 'kho', 13: 'voi' }, ev: [{ at: 4, k: 'rain' }, { at: 12, k: 'rain' }], nv: { k: 'noWet' } },
+    n: 17, gap: 6.6, pat: 30, group: [1, 2], don: true, bowls: 6, la: { 3: 'kho', 7: 'voi', 10: 'kho', 13: 'voi' }, ev: [{ at: 4, k: 'rain' }, { at: 12, k: 'rain' }], nv: { k: 'noWet' } },
   { ...QUAN, ten: 'Mất điện', toi: true, moi: 'Bán buổi tối, đang đông thì cả phố tối om. Chạm đèn dầu hai lần để quẹt diêm thắp đèn.',
     n: 17, gap: 6.4, pat: 29, group: [1, 2], don: true, bowls: 6, la: { 4: 'kho', 9: 'quyt', 12: 'kho' }, ev: [{ at: 4, k: 'dark' }, { at: 12, k: 'dark' }], nv: { k: 'noSlow' } },
   { ...QUAN, ten: 'Giờ tan tầm', moi: 'Đông nghịt khách vội! Có xe đua phóng qua thì khách mải xem, tranh thủ lúc đó mà dọn rửa.',
-    n: 20, gap: 7.3, pat: 32, group: [1, 2, 2], don: true, bowls: 6, la: { 3: 'voi', 5: 'kho', 7: 'voi', 12: 'voi', 14: 'kho', 17: 'voi' }, ev: [{ at: 6, k: 'race' }, { at: 13, k: 'rain' }], nv: { k: 'noLeave' } },
+    n: 20, gap: 7.4, pat: 33, group: [1, 2, 2], don: true, bowls: 6, la: { 3: 'voi', 5: 'kho', 7: 'voi', 12: 'voi', 14: 'kho', 17: 'voi' }, ev: [{ at: 6, k: 'race' }, { at: 13, k: 'rain' }], nv: { k: 'noLeave' } },
   { ...QUAN, ten: 'Khách ruột', toi: true, moi: 'Nghỉ tay một buổi. Hôm nay có hai khách quen, ai có trái tim thì nhớ món giúp, lần sau họ chỉ nói "như mọi khi".',
     n: 15, gap: 6.2, pat: 30, group: [1, 2], don: true, bowls: 6, quen: { 0: 'bacu', 2: 'ongdo', 5: 'bacu', 7: 'ongdo', 10: 'bacu', 12: 'ongdo' }, la: { 3: 'kho', 8: 'quyt', 11: 'kho' }, nv: { k: 'noWrong' } },
   { ...QUAN, ten: 'Khách áo vàng', moi: 'Đuổi xe đua xong, chú cảnh sát ghé ăn phở. Chan đúng vạch thì chú trả gấp ba.',
     n: 18, gap: 6, pat: 27, group: [1, 2], don: true, bowls: 6, la: { 5: 'vip', 9: 'voi', 13: 'vip', 15: 'vip' }, ev: [{ at: 4, k: 'race' }, { at: 11, k: 'race' }], nv: { k: 'vip', v: 3 } },
   { ...QUAN, ten: 'Tất niên', toi: true, moi: 'Tối cuối năm, cả phố đi sắm Tết. Mưa phùn rồi mất điện, bán thật đắt để mở quán lớn!',
-    n: 24, gap: 6.8, pat: 31, group: [1, 2, 1, 3], don: true, bowls: 7, la: { 3: 'voi', 6: 'kho', 8: 'quyt', 14: 'vip', 16: 'kho', 19: 'voi', 22: 'vip' },
+    n: 24, gap: 7.1, pat: 33, group: [1, 2, 1, 3], don: true, bowls: 7, la: { 3: 'voi', 6: 'kho', 8: 'quyt', 14: 'vip', 16: 'kho', 19: 'voi', 22: 'vip' },
     ev: [{ at: 5, k: 'rain' }, { at: 15, k: 'dark' }], nv: { k: 'combo', v: 12 } },
   // ---------- Quán lớn ----------
   { ...LON, ten: 'Lên tầng hai', moi: 'Tầng hai gọi món bằng phiếu ở hai góc trên. Vuốt tô lên phiếu, giỏ sẽ kéo phở lên lầu. Tô bẩn tầng hai tự về chậu.',
-    n: 18, gap: 7.4, pat: 36, group: [1, 1, 2], la: { 7: 'voi', 10: 'kho', 13: 'voi' }, nv: { k: 'combo', v: 10 } },
+    n: 18, gap: 7.8, pat: 39.5, group: [1, 1, 2], la: { 7: 'voi', 10: 'kho', 13: 'voi' }, nv: { k: 'combo', v: 10 } },
   { ...LON, ten: 'Chảo quẩy', moi: 'Khách gọi thêm quẩy. Chạm chảo để thả, đợi vàng thì chạm lần nữa để vớt vào tô. Mỗi mẻ hai phần, để lâu là cháy!',
     n: 17, gap: 7.2, pat: 35, group: [1, 2], up: 0, quay: .55, la: { 4: 'kho', 9: 'kho' }, nv: { k: 'noBurn' } },
   { ...LON, ten: 'Không người lái', moi: 'Khách xưa gọi "phở không người lái" là phở không có thịt: chỉ bánh, hành và nước dùng thôi nhé.',
-    n: 18, gap: 7.4, pat: 35, group: [1, 1, 2], la: { 3: 'kgl', 7: 'kgl', 9: 'kho', 12: 'kgl', 16: 'kgl' }, nv: { k: 'noWrong' } },
+    n: 18, gap: 7.8, pat: 38.5, group: [1, 1, 2], la: { 3: 'kgl', 7: 'kgl', 9: 'kho', 12: 'kgl', 16: 'kgl' }, nv: { k: 'noWrong' } },
   { ...LON, ten: 'Đoàn kiểm tra', moi: 'Đoàn kiểm tra vệ sinh báo trước 8 giây. Dọn bàn, rửa tô cho kịp: sạch thì được thưởng, bẩn thì bị phạt.',
     n: 18, gap: 6.6, pat: 31, group: [1, 2], up: 0, quay: .3, la: { 4: 'kho', 11: 'kho' }, ev: [{ at: 5, k: 'soi' }, { at: 10, k: 'soi' }, { at: 15, k: 'soi' }], nv: { k: 'noBan' } },
   { ...LON, ten: 'Quỵt tập thể', toi: true, moi: 'Có những cặp ăn xong cùng chạy, mỗi người một ngả! Tay phải nhanh, bắt cho đủ cả đôi.',
-    n: 19, gap: 6.2, pat: 29, group: [2, 1], up: 1, nhom: true, la: { 3: 'quyt', 4: 'quyt', 9: 'quyt', 10: 'quyt', 15: 'quyt', 16: 'quyt' }, nv: { k: 'noEscape' } },
+    n: 19, gap: 6, pat: 27.5, group: [2, 1], up: 1, nhom: true, la: { 3: 'quyt', 4: 'quyt', 9: 'quyt', 10: 'quyt', 15: 'quyt', 16: 'quyt' }, nv: { k: 'noEscape' } },
   { ...LON, ten: 'Đám cưới', moi: 'Nhà gái đặt cả bốn bàn, cả bàn gọi giống nhau. Phục vụ trọn bốn người trong 14 giây để nhận phong bì.',
-    n: 20, gap: 5.8, pat: 32, group: [4, 1], up: 1, bowls: 8, nhom: true, giong: true, nv: { k: 'nhom', v: 2 } },
+    n: 20, gap: 5.6, pat: 30.5, group: [4, 1], up: 1, bowls: 8, nhom: true, giong: true, nv: { k: 'nhom', v: 2 } },
   { ...LON, ten: 'Đêm tối trời', toi: true, moi: 'Mất điện là có kẻ ăn quỵt rồi chuồn. Tối om thì không bắt được, phải có đèn đã!',
     n: 19, gap: 7.2, pat: 35, group: [1, 2], up: 0, quay: .3, la: { 5: 'kho', 13: 'kho' }, ev: [{ at: 4, k: 'dark', len: 2 }, { at: 12, k: 'dark', len: 2 }], nv: { k: 'noEscape' } },
   { ...LON, ten: 'Hẹn cũ', moi: 'Một buổi thong thả. Hai khách quen có trái tim ghé lại, nhớ món giúp họ nhé.',
-    n: 17, gap: 7.2, pat: 35, group: [1, 1, 2], quen: { 1: 'xichlo', 3: 'nonla', 6: 'xichlo', 9: 'nonla', 12: 'xichlo', 15: 'nonla' }, la: { 4: 'kho', 8: 'kho', 13: 'kho' }, nv: { k: 'noWrong' } },
+    n: 17, gap: 7.5, pat: 38, group: [1, 1, 2], quen: { 1: 'xichlo', 3: 'nonla', 6: 'xichlo', 9: 'nonla', 12: 'xichlo', 15: 'nonla' }, la: { 4: 'kho', 8: 'kho', 13: 'kho' }, nv: { k: 'noWrong' } },
   { ...LON, ten: 'Chiều chủ nhật', moi: 'Mưa đổ, rồi đoàn kiểm tra ghé đúng lúc đông nhất. Giữ quán sạch từ đầu thì đỡ cuống.',
-    n: 22, gap: 8.5, pat: 42, group: [1, 1, 2], la: { 3: 'voi', 6: 'kho', 10: 'voi', 14: 'kho', 17: 'voi' }, ev: [{ at: 6, k: 'rain' }, { at: 14, k: 'soi' }], nv: { k: 'noLeave' } },
+    n: 22, gap: 8.5, pat: 42.5, group: [1, 1, 2], la: { 3: 'voi', 6: 'kho', 10: 'voi', 14: 'kho', 17: 'voi' }, ev: [{ at: 6, k: 'rain' }, { at: 14, k: 'soi' }], nv: { k: 'noLeave' } },
   { ...LON, ten: 'Đông nhất phố', toi: true, moi: 'Cả phố kéo đến quán bạn. Trên lầu gọi, dưới nhà đợi, chảo quẩy sôi. Để dành nút Rao cho lúc nghẹt thở nhất!',
-    n: 24, gap: 9.4, pat: 48, group: [1, 1, 2, 1, 2], bowls: 8, quay: .3, la: { 4: 'voi', 9: 'kho', 13: 'voi', 17: 'kho', 21: 'voi' },
+    n: 24, gap: 9.4, pat: 48.5, group: [1, 1, 2, 1, 2], bowls: 8, quay: .3, la: { 4: 'voi', 9: 'kho', 13: 'voi', 17: 'kho', 21: 'voi' },
     ev: [{ at: 8, k: 'soi' }, { at: 17, k: 'dark' }], nv: { k: 'combo', v: 15 } },
   // ---------- Chợ hoa Tết ----------
   { ...TET, ten: 'Chợ hoa Hàng Lược', moi: 'Ra chợ hoa bán Tết, khỏi phải dọn rửa! Khách ôm cành đào thì vài giây sau hoa che mất phiếu: nhìn kỹ, nhớ món rồi hãy làm. Đúng thì boa gấp đôi.',
-    n: 17, gap: 5.6, pat: 28, group: [1, 2], la: { 2: 'dao', 5: 'dao', 7: 'kho', 9: 'dao', 12: 'dao', 15: 'dao' }, nv: { k: 'combo', v: 10 } },
+    n: 17, gap: 5.3, pat: 25.5, group: [1, 2], la: { 2: 'dao', 5: 'dao', 7: 'kho', 9: 'dao', 12: 'dao', 15: 'dao' }, nv: { k: 'combo', v: 10 } },
   { ...TET, ten: 'Gió mùa về', moi: 'Gió thổi bay phiếu gọi món! Chạm vào tờ phiếu đang bay để giữ lại. Để bay mất thì khách bực, và một lúc sau mới gọi lại món.',
-    n: 18, gap: 5.6, pat: 27, group: [1, 2], la: { 4: 'voi', 8: 'kho', 11: 'voi', 15: 'kho' }, ev: [{ at: 3, k: 'gio' }, { at: 8, k: 'gio' }, { at: 13, k: 'gio' }], nv: { k: 'noGio' } },
+    n: 18, gap: 5.4, pat: 25.5, group: [1, 2], la: { 4: 'voi', 8: 'kho', 11: 'voi', 15: 'kho' }, ev: [{ at: 3, k: 'gio' }, { at: 8, k: 'gio' }, { at: 13, k: 'gio' }], nv: { k: 'noGio' } },
   { ...TET, ten: 'Mâm mang về', moi: 'Có nhà đặt cả mâm phở mang về. Nấu đúng món ghi trên mâm rồi chạm vào mâm để xếp tô, đủ số trước khi hết giờ thì được thưởng thêm.',
     n: 17, gap: 6.7, pat: 33, group: [1, 2], la: { 6: 'kho', 13: 'kho' }, ev: [{ at: 3, k: 'mam', n: 2 }, { at: 8, k: 'mam', n: 2 }, { at: 13, k: 'mam', n: 3 }], nv: { k: 'noMam' } },
   { ...TET, ten: 'Đi sắm Tết', moi: 'Ai cũng tay xách nách mang, đông thế này là có kẻ ăn quỵt. Đừng để mâm phở làm bạn quên khách đang chờ.',
-    n: 19, gap: 7, pat: 35, group: [1, 2], la: { 2: 'dao', 5: 'quyt', 8: 'voi', 10: 'dao', 13: 'quyt', 16: 'voi' }, ev: [{ at: 7, k: 'mam', n: 2 }, { at: 14, k: 'mam', n: 2 }], nv: { k: 'noEscape' } },
+    n: 19, gap: 6.9, pat: 34, group: [1, 2], la: { 2: 'dao', 5: 'quyt', 8: 'voi', 10: 'dao', 13: 'quyt', 16: 'voi' }, ev: [{ at: 7, k: 'mam', n: 2 }, { at: 14, k: 'mam', n: 2 }], nv: { k: 'noEscape' } },
   { ...TET, ten: 'Mưa phùn', moi: 'Mưa xuân lất phất, gió lùa ngang chợ. Kéo dây hạ bạt trước, rồi giữ lấy tờ phiếu.',
-    n: 19, gap: 6, pat: 30, group: [1, 2], la: { 3: 'dao', 7: 'dao', 9: 'kho', 12: 'dao', 17: 'dao' }, ev: [{ at: 4, k: 'rain' }, { at: 9, k: 'gio' }, { at: 13, k: 'rain' }, { at: 17, k: 'gio' }], nv: { k: 'noWet' } },
+    n: 19, gap: 5.6, pat: 27, group: [1, 2], la: { 3: 'dao', 7: 'dao', 9: 'kho', 12: 'dao', 17: 'dao' }, ev: [{ at: 4, k: 'rain' }, { at: 9, k: 'gio' }, { at: 13, k: 'rain' }, { at: 17, k: 'gio' }], nv: { k: 'noWet' } },
   { ...TET, ten: 'Cả nhà đi chợ', moi: 'Cả nhà dắt nhau đi chợ hoa, phục vụ trọn nhóm trong 8 giây thì được mừng tuổi. Chuột cống cũng đi sắm Tết đấy!',
-    n: 19, gap: 6.3, pat: 29, group: [2, 1, 3], nhom: true, la: { 2: 'kho', 8: 'kho' }, ev: [{ at: 5, k: 'trom' }, { at: 9, k: 'mam', n: 2 }, { at: 15, k: 'trom' }], nv: { k: 'nhom', v: 3 } },
+    n: 19, gap: 5.7, pat: 24.5, group: [2, 1, 3], nhom: true, la: { 2: 'kho', 8: 'kho' }, ev: [{ at: 5, k: 'trom' }, { at: 9, k: 'mam', n: 2 }, { at: 15, k: 'trom' }], nv: { k: 'nhom', v: 3 } },
   { ...TET, ten: 'Đêm hai ba tháng Chạp', toi: true, moi: 'Đêm tiễn ông Táo, cả chợ mất điện giữa lúc gió nổi. Thắp đèn dầu lên rồi bán tiếp.',
-    n: 19, gap: 6, pat: 30, group: [1, 2], la: { 3: 'dao', 6: 'kho', 9: 'quyt', 13: 'dao', 16: 'quyt' }, ev: [{ at: 4, k: 'dark' }, { at: 9, k: 'gio' }, { at: 14, k: 'dark' }], nv: { k: 'noSlow' } },
+    n: 19, gap: 5.6, pat: 26, group: [1, 2], la: { 3: 'dao', 6: 'kho', 9: 'quyt', 13: 'dao', 16: 'quyt' }, ev: [{ at: 4, k: 'dark' }, { at: 9, k: 'gio' }, { at: 14, k: 'dark' }], nv: { k: 'noSlow' } },
   { ...TET, ten: 'Tết đoàn viên', toi: true, moi: 'Màn nghỉ tay. Khách quen ghé chúc Tết, nhớ món giúp họ nhé. Lúc bắn pháo hoa ai cũng mải ngắm trời, không ai sốt ruột cả.',
-    n: 16, gap: 6.2, pat: 31, group: [1, 2], quen: { 0: 'nonla', 2: 'ongdo', 5: 'nonla', 7: 'ongdo', 10: 'nonla', 13: 'ongdo' }, ev: [{ at: 4, k: 'phao' }, { at: 11, k: 'phao' }], nv: { k: 'noWrong' } },
+    n: 16, gap: 5.8, pat: 28, group: [1, 2], quen: { 0: 'nonla', 2: 'ongdo', 5: 'nonla', 7: 'ongdo', 10: 'nonla', 13: 'ongdo' }, ev: [{ at: 4, k: 'phao' }, { at: 11, k: 'phao' }], nv: { k: 'noWrong' } },
   { ...TET, ten: 'Ba mươi Tết', moi: 'Ngày cuối năm, ai cũng vội về nhà. Mâm mang về, gió, mưa, hoa đào lẫn lộn: việc nào gấp thì làm trước!',
-    n: 22, gap: 6.8, pat: 34, group: [1, 2], la: { 2: 'dao', 5: 'voi', 9: 'kho', 11: 'dao', 14: 'voi', 17: 'dao', 20: 'voi' }, ev: [{ at: 4, k: 'gio' }, { at: 8, k: 'mam', n: 2 }, { at: 13, k: 'rain' }, { at: 18, k: 'gio', n: 2 }], nv: { k: 'noLeave' } },
+    n: 22, gap: 6.6, pat: 32, group: [1, 2], la: { 2: 'dao', 5: 'voi', 9: 'kho', 11: 'dao', 14: 'voi', 17: 'dao', 20: 'voi' }, ev: [{ at: 4, k: 'gio' }, { at: 8, k: 'mam', n: 2 }, { at: 13, k: 'rain' }, { at: 18, k: 'gio', n: 2 }], nv: { k: 'noLeave' } },
   { ...TET, ten: 'Giao thừa', toi: true, moi: 'Đêm bán hàng đông nhất năm, chờ pháo hoa lúc giao thừa. Để dành nút Rao cho lúc đông nhất nhé. Chúc mừng năm mới!',
-    n: 24, gap: 6.8, pat: 34, group: [1, 2, 1, 3], la: { 2: 'dao', 5: 'voi', 8: 'kho', 10: 'quyt', 13: 'dao', 16: 'voi', 19: 'dao', 21: 'quyt' }, ev: [{ at: 4, k: 'gio' }, { at: 9, k: 'mam', n: 3 }, { at: 15, k: 'gio', n: 2 }, { at: 22, k: 'phao' }], nv: { k: 'combo', v: 15 } },
+    n: 24, gap: 6.5, pat: 31.5, group: [1, 2, 1, 3], la: { 2: 'dao', 5: 'voi', 8: 'kho', 10: 'quyt', 13: 'dao', 16: 'voi', 19: 'dao', 21: 'quyt' }, ev: [{ at: 4, k: 'gio' }, { at: 9, k: 'mam', n: 3 }, { at: 15, k: 'gio', n: 2 }, { at: 22, k: 'phao' }], nv: { k: 'combo', v: 15 } },
 ];
 // ma: số hiệu gốc của màn, dùng để lưu sao và sinh danh sách khách. Có xếp lại thứ tự thì ma vẫn giữ nguyên, người chơi cũ không mất sao. Màn mới: lấy ma chưa ai dùng (từ 40).
 LEVELS.forEach((L, i) => { L.ma ??= i < 10 ? i : i < 20 ? i + 20 : i < 40 ? i - 10 : i; });
@@ -828,6 +831,13 @@ const NgonNgu = (() => {
     "Chỉ để đẹp, không làm khách chờ lâu hơn hay trả nhiều hơn.": "Just for looks: customers neither wait longer nor pay more.",
     "Dùng": "Use",
     "Đã có": "Owned",
+    "Sổ lượt chơi": "Play log",
+    "Mỗi chặng đã thắng mấy lượt trên tổng số lượt chơi. Sổ chỉ nằm trong máy này, muốn góp ý cho người làm game thì chép rồi gửi giúp nhé.": "Wins out of plays in each chapter. The log stays on this device. To help the maker of the game, copy it and send it over.",
+    "Nội dung sổ": "Log text",
+    "Chép sổ": "Copy log",
+    "Chưa chơi": "Not played yet",
+    "Lượt nào cũng thắng": "Won every time",
+    "Đã chép. Dán vào tin nhắn để gửi.": "Copied. Paste it into a message to send.",
     "Sao lưu": "Backup",
     "Riêng tư": "Privacy",
     "Nút dành cho bản thử": "Test build only",
@@ -908,6 +918,7 @@ const NgonNgu = (() => {
   const MAU = [ // câu có số hoặc có phần thay đổi
     [/^Bán (\d+) tô phở$/, n => `Sell ${n} bowls`], [/^Bán xong (\d+) màn$/, n => `Beat ${n} levels`], [/^Rao phở (\d+) lần$/, n => `Make ${nhieu(n, 'call')}`], [/^Đuổi chuột (\d+) lần$/, n => `Shoo ${nhieu(n, 'rat')}`], [/^Bắt (\d+) kẻ ăn quỵt$/, n => `Catch ${nhieu(n, 'runaway')}`], [/^Mời (\d+) tách cà phê$/, n => `Serve ${nhieu(n, 'coffee')}`], [/^Dọn (\d+) bàn$/, n => `Clear ${nhieu(n, 'table')}`],
     [/^Xong rồi, đang có (\d+) sao\.$/, n => `Done, you have ${nhieu(n, 'star')}.`], [/^Mua (Bỏ quảng cáo giữa màn|Gói hội phố)$/, t => `Buy ${dich(t)}`],
+    [/^Vất vả nhất ở màn (\d+)$/, n => `Toughest: level ${n}`],
     [/^Nhận (\d+)$/, n => `Claim ${n}`], [/^Làm đủ cả ba được thêm (\d+) nghìn\.$/, n => `Finish all three for ${n}k more.`], [/^Phiên chợ: (.+)$/, t => `Market: ${dich(t)}`], [/^Chợ khuya: (.+)$/, t => `Night market: ${dich(t)}`], [/^Khách khuya nóng ruột hơn hẳn\. (.+)$/, t => `Night customers are far less patient. ${dich(t)}`], [/^Khó hơn, mỗi sao thưởng (\d+) nghìn$/, n => `Harder, ${n}k per star`], [/^Xong màn (\d+) là được vào chợ$/, n => `Beat level ${n} to enter`], [/^Hôm nay được (\d) trên 3 sao, bán lại để thêm sao$/, n => `${n} of 3 stars today, replay for more`], [/^Mỗi ngày một luật lạ, mỗi sao thưởng (\d+) nghìn$/, n => `A new twist every day, ${n}k per star`],
     [/^Thưởng phiên chợ (\d+) nghìn!$/, n => `Market bonus: ${n}k!`], [/^Đã phục vụ (\d+), tới (\d+) thì có chuyện mới$/, (a, b) => `Served ${a}, next story at ${b}`],
     [/^(\d+) nghìn$/, n => `${n}k`], [/^(\d+) tô$/, n => nhieu(n, 'bowl')], [/^([\d,]+) giây$/, n => `${n.replace(',', '.')}s`], [/^Màn (\d+): (.+)$/, (n, t) => `Level ${n}: ${dich(t)}`], [/^Màn (\d+), (.+), (\d) sao$/, (n, t, s) => `Level ${n}, ${dich(t)}, ${nhieu(s, 'star')}`],
@@ -1815,7 +1826,7 @@ const Nhac = (() => {
 </script><script>// Vòng lặp, thao tác chạm, âm thanh và các màn hình.
 {
   const $ = id => document.getElementById(id), cv = $('cv'), ctx = cv.getContext('2d'), D = Draw, E = Engine;
-  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, KEY = 'phoganh1';
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, KEY = 'phoganh1', BAN = '7.0';
   let S = 1, OX = 0, H = 720, W = 400, dpr = 1, T = 0, last = 0, acc = 0;
   let save = { stars: {}, lose: {}, open: false, mute: false, shop: false, do: {} }, G = null, L = null, id = 0, screen = 'menu', paused = false, shopT = 0;
   let tab = 0, big = false, SX = [70, 200, 330];
@@ -1851,7 +1862,7 @@ const Nhac = (() => {
   const whistle = () => { for (let i = 0; i < 2; i++) for (let k = 0; k < 6; k++) tone(k % 2 ? 2300 : 2050, .06, 'square', .06, 2200, i * .42 + k * .05); };
 
   // nhạc nền kiểu radio xưa (nhac.js), phát liền từ màn này sang màn khác, chỉ ngừng khi nghỉ tay; lúc rao phở thì nhanh lên và có thêm trống, mõ
-  const music = () => { if (ac?.state === 'running') Nhac.chay(ac, master, screen !== 'pause' && !save.mute && save.nhac !== 0, screen === 'play' && G?.rush > 0, ['cho', 'qua', 'so', 'cai', 'luu', 'rieng'].includes(screen) ? undefined : screen === 'menu' ? tab === 3 : screen === 'shop' ? big === 3 || big > 4 : !!L?.toi, screen === 'play' && G ? E.tocDo(G) : 1); }; // cảnh đêm thì đổi sang bài đêm
+  const music = () => { if (ac?.state === 'running') Nhac.chay(ac, master, screen !== 'pause' && !save.mute && save.nhac !== 0, screen === 'play' && G?.rush > 0, ['cho', 'qua', 'so', 'cai', 'luu', 'ghi', 'rieng'].includes(screen) ? undefined : screen === 'menu' ? tab === 3 : screen === 'shop' ? big === 3 || big > 4 : !!L?.toi, screen === 'play' && G ? E.tocDo(G) : 1); }; // cảnh đêm thì đổi sang bài đêm
 
   Life.onSound(k => { // tiếng xe nhỏ thôi để không lấn tiếng còi trật tự
     if (!ac || save.mute || !['menu', 'play'].includes(screen)) return; const n = k === 'chase' ? 3 : 1;
@@ -1860,12 +1871,12 @@ const Nhac = (() => {
   });
 
   // ---------- màn hình ----------
-  const show = (name) => { screen = name; for (const p of ['menu', 'intro', 'end', 'pause', 'shop', 'cho', 'qua', 'so', 'cai', 'luu', 'rieng', 'cuu']) $(p).hidden = p !== name; QuangCao.choi(name === 'play'); $('hud').hidden = !['play', 'pause'].includes(name); $('hint').textContent = ''; const f = !['play'].includes(name) && $(name).querySelector('[data-first]'); if (f) f.focus({ preventScroll: true }); };
+  const show = (name) => { screen = name; for (const p of ['menu', 'intro', 'end', 'pause', 'shop', 'cho', 'qua', 'so', 'cai', 'luu', 'ghi', 'rieng', 'cuu']) $(p).hidden = p !== name; QuangCao.choi(name === 'play'); $('hud').hidden = !['play', 'pause'].includes(name); $('hint').textContent = ''; const f = !['play'].includes(name) && $(name).querySelector('[data-first]'); if (f) f.focus({ preventScroll: true }); };
   const STAR = on => `<svg viewBox="0 0 24 24" class="${on ? 'on' : ''}" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.6 1.3 6.7L12 17.4l-6 3.4 1.3-6.7-5-4.6 6.8-.8z"/></svg>`;
   // bản đồ phố: vị trí mười màn, tính từ giữa khung và từ đáy lên; nút bấm nằm trong #list, con đường vẽ trên canvas
   const NUT = [[44, 214], [122, 224], [200, 212], [278, 224], [356, 218], [354, 334], [278, 344], [200, 332], [122, 344], [46, 334]];
   let tiep = 0, thap = false; // tiep: màn nên bán tiếp; thap: màn hình quá thấp (điện thoại nằm ngang) thì dùng danh sách thay bản đồ
-  const veNha = () => ['menu', 'qua', 'so', 'cai', 'luu', 'rieng'].includes(screen) || screen === 'cho' && ve === 'menu';
+  const veNha = () => ['menu', 'qua', 'so', 'cai', 'luu', 'ghi', 'rieng'].includes(screen) || screen === 'cho' && ve === 'menu';
   function menu() {
     boVan(); vo = 0; ph = false; $('vo').hidden = !coVo(tab); $('vok').textContent = save.vo?.[tab] ? `Kỷ lục ${save.vo[tab]} tô` : 'Chưa có kỷ lục'; G = null; L = null; apNB(); fx.pop = []; fx.tarp = 0; paused = false; stopPour(); show('menu'); const n = total(), ok = MO[tab + 1](), need = [SAO_RA_TAU, SAO_MO_QUAN, SAO_QUAN_LON, SAO_KE, SAO_TET][tab], ke = ['ra phố đường tàu', 'mở quán nhỏ', 'mở quán lớn', 'ra chợ hoa Tết', 'xong chặng này'][tab], khoa = !save.open && !isOpen(tab * 10);
     const mo = [...LEVELS.keys()].filter(isOpen), day = mo.filter(i => Math.floor(i / 10) === tab), moi = i => !cnt(i), thieu = i => cnt(i) < 3; tiep = day.find(moi) ?? mo.find(moi) ?? day.find(thieu) ?? mo.find(thieu) ?? day[0] ?? 0;
@@ -1879,7 +1890,7 @@ const Nhac = (() => {
     for (const [k, ten, on] of [['nhac', 'Nhạc nền', save.nhac !== 0], ['tdong', 'Tiếng động', save.tdong !== 0], ['rung', 'Rung', save.rung !== 0], ['tha', 'Thong thả', !!save.tha]]) { $(k).textContent = `${ten}: ${on ? 'bật' : 'tắt'}`; $(k).setAttribute('aria-pressed', on); } $('rung').hidden = !navigator.vibrate; $('thu').hidden = THAT; };
   const THAT = 'that' in document.documentElement.dataset; // bản phát hành: ẩn các nút thử (dong-goi.py --that)
   // ---------- sao lưu: mã chữ chứa cả tiến độ, chép sang máy khác được. Đồ mua bằng tiền thật không nằm trong mã, máy mới bấm khôi phục ----------
-  const GIU = { stars: {}, lose: {}, do: {}, nb: {}, nbx: {}, vo: {}, vang: {}, qua: {}, viec: {}, phien: {}, tk: {}, tt: {}, ch: {}, tr: {}, vi: 0, bat: 0, goi: 0, qcm: 0, tha: 0, nv: '', moi: true, shop: true, big: true, ke: true, tet: true };
+  const GIU = { stars: {}, lose: {}, do: {}, nb: {}, nbx: {}, vo: {}, vang: {}, qua: {}, viec: {}, phien: {}, tk: {}, tt: {}, ch: {}, tr: {}, sg: {}, vi: 0, bat: 0, goi: 0, qcm: 0, tha: 0, nv: '', moi: true, shop: true, big: true, ke: true, tet: true };
   const maLuu = () => { const o = {}; for (const k in GIU) if (save[k] !== undefined) o[k] = save[k]; return 'PG1.' + btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(o)))); };
   function docMa(s) { // trả về null nếu mã sai; chỉ nhận những mục quen, đúng kiểu
     try { s = s.replace(/\s/g, ''); if (!s.startsWith('PG1.')) return null; const o = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(s.slice(4)), x => x.charCodeAt(0)))), r = {}; if (!o || typeof o.stars !== 'object' || !o.stars) return null;
@@ -1891,6 +1902,18 @@ const Nhac = (() => {
   async function chepMa() { const o = $('lma'); let ok = false; o.value = maLuu(); try { await navigator.clipboard.writeText(o.value); ok = true; } catch { o.focus(); o.select(); try { ok = document.execCommand('copy'); } catch {} } $('ltb').textContent = ok ? 'Đã chép. Dán vào tin nhắn hay ghi chú để cất.' : 'Máy không cho chép tự động, bạn giữ vào ô chữ rồi chọn Sao chép nhé.'; }
   function dungMa() { const o = docMa($('lma').value); if (!o) { $('ltb').textContent = 'Mã này không đúng, bạn dán lại giúp nhé.'; return; } chac('lnhap', 'Bấm lần nữa để thay', () => { thayLuu({ ...tuDau(), ...o }); $('ltb').textContent = `Xong rồi, đang có ${total()} sao.`; }); }
   const xoaHet = () => chac('lxoa', 'Bấm lần nữa để xóa hẳn', () => { thayLuu(tuDau()); $('lma').value = maLuu(); $('ltb').textContent = 'Đã xóa hết, bạn chơi lại từ đầu được rồi.'; });
+  // ---------- sổ lượt chơi: để biết màn nào khó với người thật. Chỉ nằm trong máy, người chơi tự chép gửi ----------
+  // save.sg[số hiệu màn]: c lượt chơi · t thắng · l thua · q qua màn ở lượt thứ mấy · s lượt đủ ba sao · h lượt bật Thong thả (không tính vào c, t, l). Bỏ dở = c - t - l. Giờ cao điểm, phiên chợ, bán không nghỉ không ghi
+  const dongGhi = i => { const g = save.sg?.[MA(i)] || {}, n = k => Math.max(0, Math.floor(+g[k] || 0)); return { c: Math.max(n('c'), n('t') + n('l')), t: n('t'), l: n('l'), q: n('q'), s: n('s'), h: n('h') }; };
+  const suaGhi = (i, f) => { const g = dongGhi(i); f(g); save.sg = { ...save.sg, [MA(i)]: g }; keep(); };
+  let ghiTha = false; // ván đang bán có bật Thong thả không
+  const vaoVan = () => { if (vo || ph || cao) return; ghiTha = !!save.tha; suaGhi(id, g => { ghiTha ? g.h++ : g.c++; }); };
+  const xongVan = (win, sao, cu) => { if (cao || ghiTha) return; suaGhi(id, g => { if (win) { g.t++; if (sao > 2) g.s++; if (!g.q && !cu) g.q = Math.max(1, g.c); } else g.l++; g.c = Math.max(g.c, g.t + g.l); }); };
+  const chuGhi = () => { const D = LEVELS.map((L, i) => [i, dongGhi(i)]).filter(([, g]) => g.c || g.h); return [`Sổ lượt chơi Phở Gánh ${BAN}`, `${total()} sao, ${Object.values(save.do).filter(Boolean).length} đồ nghề${save.open ? ', đang mở hết màn' : ''}`, ...D.map(([i, g]) => `Màn ${i + 1}: chơi ${g.c}, thắng ${g.t}, thua ${g.l}, bỏ dở ${g.c - g.t - g.l}, đủ ba sao ${g.s}${g.q ? `, qua ở lượt ${g.q}` : ''}${g.h ? `, thong thả ${g.h}` : ''}`), ...(D.length ? [] : ['Chưa có lượt nào'])].join('\n'); };
+  function moGhi() { show('ghi'); const ul = $('ghitrang'); ul.textContent = ''; $('ghma').value = chuGhi(); $('ghtb').textContent = '';
+    ['Gánh rong', 'Đường tàu', 'Quán nhỏ', 'Quán lớn', 'Chợ Tết'].forEach((ten, t) => { const D = Array.from({ length: 10 }, (_, k) => [t * 10 + k + 1, dongGhi(t * 10 + k)]).filter(([, g]) => g.c), c = D.reduce((s, [, g]) => s + g.c, 0), li = dongTien(ul, ten, D.reduce((s, [, g]) => s + g.t, 0), c), p = document.createElement('small'), kho = D.filter(([, g]) => g.t < g.c).sort((a, b) => a[1].t / a[1].c - b[1].t / b[1].c || b[1].c - a[1].c)[0];
+      if (!c) li.querySelector('s').style.width = 0; p.textContent = !c ? 'Chưa chơi' : kho ? `Vất vả nhất ở màn ${kho[0]}` : 'Lượt nào cũng thắng'; li.firstChild.append(p); }); }
+  async function chepGhi() { const o = $('ghma'); let ok = false; try { await navigator.clipboard.writeText(o.value); ok = true; } catch { o.focus(); o.select(); try { ok = document.execCommand('copy'); } catch {} } $('ghtb').textContent = ok ? 'Đã chép. Dán vào tin nhắn để gửi.' : 'Máy không cho chép tự động, bạn giữ vào ô chữ rồi chọn Sao chép nhé.'; }
   // ---------- đồ trang trí và cửa hàng ----------
   const apTT = () => TrangTri.dat(save.tr), coTT = k => save.open || !!save.tr?.co?.[k];
   const themTT = k => { save.tr = { ...save.tr, co: { ...save.tr?.co, [k]: 1 } }; }, capMon = id => { save.mua = { ...save.mua, [id]: 1 }; (CuaHang.MON[id]?.cho || []).forEach(themTT); };
@@ -1950,7 +1973,7 @@ const Nhac = (() => {
     apNB(); const nv = NguoiBan.dang, n = NGUOI_BAN[nv]; $('inv').hidden = NB.filter(coNB).length < 2; matNB($('inv').firstChild, nv); $('ivt').textContent = n.ten; $('ivk').textContent = n.ky || 'Không có kỹ năng'; veCao(); veGoi();
     $('ik').textContent = L.seats ? 'Máy tính: A S D F lấy đồ, giữ phím cách để chan, W đổi tô, J K L ; giao khách' + (L.don ? ' và dọn bàn, giữ R rửa tô' : '') + ', H xử lý sự cố' + (L.up ? ', U I giao lên tầng hai' : '') + (L.tet ? ', M xếp tô vào mâm.' : L.quay ? ', E rán và vớt quẩy.' : L.cf ? ', E pha và mời cà phê.' : '.') : 'Máy tính: A S D F lấy đồ, giữ phím cách để chan, J K L giao khách. Hoặc dùng chuột, bấm thẳng vào khách để giao.'; }
   const THONG_THA = 1.8; // chế độ thong thả: sức chờ của khách nhân lên chừng này
-  function start() { if (vo) voCu = save.vo?.[vo - 1] || 0; L = vo ? khongNghi(vo - 1) : ph ? So.manCho(So.cho(), !!L?.khuya) : cao ? { ...LEVELS[id], gap: LEVELS[id].gap * CAO_DIEM.gap } : LEVELS[id]; boVan(); layout(); apNB(); huyHieu(NguoiBan.dang); fx.tarp = 0; G = E.create(L, id, vo || ph ? 1 : cao ? CAO_DIEM.pat : GIUP(save.lose[MA(id)] || 0) * (save.tha ? THONG_THA : 1), { ...do_(), ...(L.quay && goi && save.goi > 0 ? { goi: 1 } : {}) }); ptr.clear(); fx.fly = []; fx.pop = []; fx.bits = []; fx.big = null; fx.ray = 0; fx.tray = {}; document.activeElement?.blur?.(); Life.reset(12); fx.alley = 0; paused = false; show('play'); hud(true); if (cao || vo || ph) fx.big = { t: vo ? 'Bán không nghỉ!' : ph ? L.ten : 'Giờ cao điểm!', a: 0 }; }
+  function start() { if (vo) voCu = save.vo?.[vo - 1] || 0; L = vo ? khongNghi(vo - 1) : ph ? So.manCho(So.cho(), !!L?.khuya) : cao ? { ...LEVELS[id], gap: LEVELS[id].gap * CAO_DIEM.gap } : LEVELS[id]; boVan(); vaoVan(); layout(); apNB(); huyHieu(NguoiBan.dang); fx.tarp = 0; G = E.create(L, id, vo || ph ? 1 : cao ? CAO_DIEM.pat : GIUP(save.lose[MA(id)] || 0) * (save.tha ? THONG_THA : 1), { ...do_(), ...(L.quay && goi && save.goi > 0 ? { goi: 1 } : {}) }); ptr.clear(); fx.fly = []; fx.pop = []; fx.bits = []; fx.big = null; fx.ray = 0; fx.tray = {}; document.activeElement?.blur?.(); Life.reset(12); fx.alley = 0; paused = false; show('play'); hud(true); if (cao || vo || ph) fx.big = { t: vo ? 'Bán không nghỉ!' : ph ? L.ten : 'Giờ cao điểm!', a: 0 }; }
   let voCu = 0; const ghiVo = () => { const t = vo - 1, n = G.st.served; if (n > (save.vo?.[t] || 0)) { save.vo = { ...save.vo, [t]: n }; keep(); } }; // ghi ngay khi tạm dừng hay rời game, để đóng game giữa chừng không mất kỷ lục
   const thuVo = () => { const bo = G.coins >> 1; ghiVo(); save.vi += bo; keep(); return bo; };
   function finishVo() { // không có thắng thua, chỉ có kỷ lục
@@ -1959,7 +1982,7 @@ const Nhac = (() => {
     $('next').hidden = $('xdoi').hidden = $('enguoi').hidden = true; $('etiem').hidden = !sam().length; $('again').className = ''; $('again').focus({ preventScroll: true }); if (moi) { vui(); confetti(); } else tone(392, .3, 'triangle', .25, 330); }
   function finish() {
     if (vo) return finishVo(); if (ph) return finishPh(); So.ghi(G, G.status === 'win');
-    stopPour(); ptr.clear(); const win = G.status === 'win', got = E.stars(G, L), k = MA(id), old = save.stars[k] || [], sao0 = total(), co0 = NB.filter(coNB);
+    stopPour(); ptr.clear(); const win = G.status === 'win', got = E.stars(G, L), k = MA(id), old = save.stars[k] || [], sao0 = total(), co0 = NB.filter(coNB); xongVan(win, got.filter(Boolean).length, old.some(Boolean));
     fx.pop = []; if (win) { save.stars[k] = got.map((s, i) => s || !!old[i]); save.lose[k] = 0; } else if (!cao) save.lose[k] = (save.lose[k] || 0) + 1; const vang = win && cao && !save.vang?.[k]; if (vang) { save.vang = { ...save.vang, [k]: 1 }; save.vi += CAO_DIEM.thuong; } const bo = win ? G.coins : Math.floor(G.coins / 2); save.vi += bo; if (win && id + 1 >= QuangCao.LUAT.tuMan) save.qcm = (save.qcm || 0) + 1; keep();
     show('end'); $('et').textContent = win ? ['', 'Bán được rồi!', 'Đắt hàng!', 'Hết sạch nồi phở!'][got.filter(Boolean).length] : G.why === 'left' ? 'Ba khách đã bỏ đi' : 'Chưa đủ tiền chợ';
     $('ecao').textContent = vang ? `Vượt giờ cao điểm, thưởng ${CAO_DIEM.thuong} nghìn!` : cao ? win ? 'Lại vượt giờ cao điểm!' : 'Giờ cao điểm đông thật, thua cũng không mất gì.' : '';
@@ -1988,10 +2011,10 @@ const Nhac = (() => {
     b.onclick = () => { audio(); if (!coNB(k)) { if (save.vi < n.gia) return; save.vi -= n.gia; save.nb = { ...save.nb, [k]: 1 }; save.nbx = { ...save.nbx, [k]: 1 }; vui(); $('vi').textContent = `${save.vi} nghìn`; } else tone(784, .12); save.nv = k; keep(); nguoi(); };
   }
   // ván đang bán dở: cất vào máy mỗi khi tạm dừng (kể cả lúc có cuộc gọi hay chuyển ứng dụng), mở lại game thì bán tiếp từ đó
-  const goiVan = () => G && G.status === 'play' ? { G: { ...G, fx: [] }, L, id, vo, ph, cao, voCu } : null, catVan = () => { try { const v = goiVan(); if (v) localStorage.setItem(KEY + 'v', JSON.stringify(v)); } catch {} }, boVan = () => { try { localStorage.removeItem(KEY + 'v'); } catch {} }, docVan = () => { try { return JSON.parse(localStorage.getItem(KEY + 'v')); } catch { return null; } };
+  const goiVan = () => G && G.status === 'play' ? { G: { ...G, fx: [] }, L, id, vo, ph, cao, voCu, ghiTha } : null, catVan = () => { try { const v = goiVan(); if (v) localStorage.setItem(KEY + 'v', JSON.stringify(v)); } catch {} }, boVan = () => { try { localStorage.removeItem(KEY + 'v'); } catch {} }, docVan = () => { try { return JSON.parse(localStorage.getItem(KEY + 'v')); } catch { return null; } };
   function moVan(v) {
     if (v?.G?.v !== 4 || v.G.status !== 'play' || !v.L || !v.vo && !v.ph && !LEVELS[v.id]) return false;
-    ({ id, L, G } = v); vo = v.vo || 0; ph = !!v.ph; cao = !!v.cao; voCu = v.voCu || 0; tab = vo ? vo - 1 : ph ? So.cho().t : Math.floor(id / 10); G.bowl = G.bowls[G.cur]; layout(); huyHieu(G.it.nv); Life.reset(12); nhanNut(); show('play'); hud(true); pause(true); return true; }
+    ({ id, L, G } = v); vo = v.vo || 0; ph = !!v.ph; cao = !!v.cao; ghiTha = !!v.ghiTha; voCu = v.voCu || 0; tab = vo ? vo - 1 : ph ? So.cho().t : Math.floor(id / 10); G.bowl = G.bowls[G.cur]; layout(); huyHieu(G.it.nv); Life.reset(12); nhanNut(); show('play'); hud(true); pause(true); return true; }
   So.gan({ save: () => save, keep, nguoi: () => NB.filter(coNB).length });
   const huyHieu = nv => { NguoiBan.dang = NGUOI_BAN[nv] ? nv : 'cohang'; $('hnv').hidden = NguoiBan.dang === 'cohang'; matNB($('hnv').firstChild, NguoiBan.dang, .9); };
   const pause = on => { if (!G || G.status !== 'play') return; if (on) { E.pour(G, false); G.wash = false; G.fx.length = 0; G.hideTo = 0; stopPour(); ptr.clear(); if (vo) ghiVo(); catVan(); } paused = on; show(on ? 'pause' : 'play'); if (!on) hud(true); };
@@ -2256,14 +2279,14 @@ const Nhac = (() => {
   $('list').onclick = e => { const b = e.target.closest('button'); if (b) { audio(); tone(520, .07); intro(+b.dataset.i); } };
   const on = (i, f) => $(i).onclick = () => { audio(); tone(520, .07); f(); };
   on('go', start); on('vo', () => introVo(tab)); on('cao', () => { cao = !cao; veCao(); }); on('goi', bamGoi); on('back', menu); on('again', start); on('home', menu); on('pz', () => pause(true)); on('cont', () => pause(false)); on('redo', () => { if (vo) thuVo(); start(); }); on('quit', () => vo && G.st.served ? finishVo() : menu()); on('sback', menu); on('toshop', () => shop(tab + 1)); on('sgo', () => intro(big * 10)); on('tiem', () => cho('menu')); on('etiem', () => cho('end')); on('cdo', () => cho(null, 0)); on('cng', () => cho(null, 1)); on('ctr', () => cho(null, 2)); on('nluu', moLuu); on('nrieng', () => show('rieng')); on('rback', () => show('cai')); on('lxong', () => show('cai')); on('lchep', chepMa); on('lnhap', dungMa); on('lxoa', xoaHet); on('nhac', () => { save.nhac = save.nhac === 0 ? 1 : 0; keep(); nhanNut(); }); on('tdong', () => { save.tdong = save.tdong === 0 ? 1 : 0; if (hieu) hieu.gain.value = save.tdong; keep(); nhanNut(); }); on('rung', () => { save.rung = save.rung === 0 ? 1 : 0; keep(); nhanNut(); rung(40); }); on('tha', () => { save.tha = save.tha ? 0 : 1; keep(); nhanNut(); }); on('chbat', () => { save.ch2 = !save.ch2; keep(); CuaHang.dat(save.ch2 ? 'thu' : 'tat'); nhanNut(); }); on('inv', () => { nbXem = null; cho('intro', 1); }); on('cback', () => { nbXem = null; if (ve === 'menu') menu(); else if (ve === 'intro') vo ? introVo(vo - 1, true) : ph ? introPh(true) : intro(id, true); else { show('end'); $('etiem').hidden = !sam().length;  } }); on('t4', () => { tab = 4; menu(); }); on('t2', () => { tab = 2; menu(); }); on('t3', () => { tab = 3; menu(); }); on('t0', () => { tab = 0; menu(); }); on('t1', () => { tab = 1; menu(); });
-  on('tiep', () => intro(tiep)); on('npho', () => { tab = Math.floor(tiep / 10); menu(); }); on('nqua', qua); on('phien', () => introPh()); on('nso', () => soQuan(So.chamKhach() && !So.chamTT() ? 1 : 0)); on('stt', () => soQuan(0)); on('skh', () => soQuan(1)); on('sodong', menu); on('qnhan', nhanQua); on('qback', menu); on('ncai', () => show('cai')); on('caiback', menu); on('qxem', quaThem); on('cuuxem', cuu); on('cuuthoi', () => finish()); on('ngu', () => { save.ng = save.ng === 'en' ? 'vi' : 'en'; keep(); NgonNgu.dat(save.ng); nhanNut(); }); on('qcbat', () => { save.qc = !save.qc; keep(); QuangCao.dat(save.qc ? 'thu' : 'tat'); nhanNut(); });
+  on('tiep', () => intro(tiep)); on('npho', () => { tab = Math.floor(tiep / 10); menu(); }); on('nqua', qua); on('phien', () => introPh()); on('nso', () => soQuan(So.chamKhach() && !So.chamTT() ? 1 : 0)); on('stt', () => soQuan(0)); on('skh', () => soQuan(1)); on('sodong', menu); on('qnhan', nhanQua); on('qback', menu); on('ncai', () => show('cai')); on('caiback', menu); on('nghi', moGhi); on('ghchep', chepGhi); on('ghxong', () => show('cai')); on('qxem', quaThem); on('cuuxem', cuu); on('cuuthoi', () => finish()); on('ngu', () => { save.ng = save.ng === 'en' ? 'vi' : 'en'; keep(); NgonNgu.dat(save.ng); nhanNut(); }); on('qcbat', () => { save.qc = !save.qc; keep(); QuangCao.dat(save.qc ? 'thu' : 'tat'); nhanNut(); });
   on('unlock', () => { save.open = !save.open; keep(); nhanNut(); }); const mute = () => { save.mute = !save.mute; if (master) master.gain.value = save.mute ? 0 : .5; keep(); nhanNut(); }; on('mute', mute); on('mute2', mute);
   addEventListener('resize', size);
   const hot = window.claude?.hot; hot?.snapshot?.(() => ({ save, van: goiVan() }));
   let booted = false;
   function boot(d) { if (booted) return; booted = true; size(); if (d?.save) save = { ...save, ...d.save }; if (THAT) save.open = save.qc = save.ch2 = false; NgonNgu.dat(save.ng); QuangCao.dat(save.qc ? 'thu' : 'tat'); CuaHang.dat(save.ch2 ? 'thu' : 'tat'); apTT(); let co = false; try { co = moVan(d?.van || docVan()); } catch {} if (!co) { tab = [4, 3, 2, 1].find(k => isOpen(k * 10)) || 0; if (save.open) tab = 0; menu(); } requestAnimationFrame(frame); document.fonts?.ready.then(size); }
   // nút Back của Android và cử chỉ quay lại: vỏ ứng dụng gọi phoLui(), trả về false nghĩa là đang ở màn hình chính, thoát được
-  window.phoLui = () => { if (!$('qc').hidden) return true; if (!$('mua').hidden) { $('muathoi').click(); return true; } if (screen === 'menu') return false; if (screen === 'play') pause(true); else $({ pause: 'cont', intro: 'back', end: 'home', shop: 'sback', cho: 'cback', qua: 'qback', so: 'sodong', cai: 'caiback', luu: 'lxong', rieng: 'rback', cuu: 'cuuthoi' }[screen]).click(); return true; };
+  window.phoLui = () => { if (!$('qc').hidden) return true; if (!$('mua').hidden) { $('muathoi').click(); return true; } if (screen === 'menu') return false; if (screen === 'play') pause(true); else $({ pause: 'cont', intro: 'back', end: 'home', shop: 'sback', cho: 'cback', qua: 'qback', so: 'sodong', cai: 'caiback', luu: 'lxong', ghi: 'ghxong', rieng: 'rback', cuu: 'cuuthoi' }[screen]).click(); return true; };
   window.__pho = { get G() { return G; }, get H() { return H; }, get S() { return S; }, get OX() { return OX; }, set pc(v) { pc = v; }, save: () => save, finish: () => finish(), moVan: () => moVan(docVan()) };
   if (hot?.ready) { hot.ready(boot); setTimeout(() => boot(hot.data), 1200); } else boot(hot?.data); // trình xem không gọi lại thì vẫn tự chạy
 }
